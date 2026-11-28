@@ -1,13 +1,15 @@
-<h1 align="center">Olá, eu sou o Adrian Américo</h1>
-<p align="center">Desenvolvedor Front-end Sênior · React, Next.js, TypeScript, Angular e Micro-frontends</p>
+<h1 align="center">Olá, eu sou Adrian Américo</h1>
+<p align="center">Desenvolvedor Front-end Sênior · React, Next.js, TypeScript e Angular</p>
 
-### Quem sou eu
+### Sobre
 
-Desenvolvedor front-end sênior focado em React, Next.js, TypeScript e Angular. Desde 2021 construo interfaces de produto: widgets reutilizáveis, painéis administrativos e plataformas com micro-frontends e design systems.
+Desenvolvo aplicações web pensando além da interface. Trabalho com arquitetura front-end, componentização, escalabilidade e qualidade de código, utilizando React, Next.js e TypeScript para construir soluções robustas, reutilizáveis e fáceis de evoluir.
 
-Hoje atuo na A5 Solutions. Antes, no Grupo W, entreguei hotsites para Brasil Cacau, Brastemp e Consul. Na KOR Solutions, liderei o front-end de uma plataforma de negociação jurídica, com micro-frontends e design system.
+Minha experiência abrange aplicações web, painéis administrativos, widgets, design systems e micro-frontends, com atuação na estruturação, desenvolvimento e manutenção de produtos digitais.
 
-Tecnólogo em Análise e Desenvolvimento de Sistemas pela UNINABUCO. Pós-graduação em Engenharia de Software pela FAVENI. Bacharelado em Sistemas da Informação em andamento na Impacta.
+Também trabalho com Angular e tecnologias do ecossistema JavaScript, buscando manter uma base de código organizada, consistente e preparada para evoluir.
+
+Formado em Análise e Desenvolvimento de Sistemas pela UNINABUCO, pós-graduado em Engenharia de Software pela FAVENI e graduando em Sistemas de Informação pela Impacta.
 
 <div align="center">
   <a href="https://adrian-americo.com.br" target="_blank"><img src="https://img.shields.io/badge/-Portf%C3%B3lio-111111?style=for-the-badge" alt="Portfólio"></a>
